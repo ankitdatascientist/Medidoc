@@ -1,5 +1,6 @@
 import streamlit as st
 from groq import Groq
+from os import getenv
 
 # ---------------------------------------------------------
 # GROQ CLIENT
